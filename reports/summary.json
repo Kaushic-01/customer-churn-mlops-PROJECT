@@ -1,0 +1,23 @@
+{
+  "model_name": "Weighted logistic",
+  "threshold": 0.45,
+  "historical_rows": 3500,
+  "historical_churn_rate": 0.09628571428571428,
+  "test_prevalence": 0.09571428571428571,
+  "test_rows": 700,
+  "no_contact_cost": 167500,
+  "all_contact_cost": 158250,
+  "grid_params": {
+    "model__class_weight": null,
+    "model__max_depth": 4,
+    "model__min_samples_leaf": 8
+  },
+  "random_params": {
+    "model__learning_rate": 0.1,
+    "model__max_depth": 1,
+    "model__min_samples_leaf": 30,
+    "model__n_estimators": 102
+  },
+  "fp_cost": 250,
+  "fn_cost": 2500
+}
